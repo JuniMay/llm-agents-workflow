@@ -1,0 +1,14 @@
+{
+  "codex": {
+    "instructions": ".codex/AGENTS.md",
+    "skills": ".agents/skills"
+  },
+  "antigravity": {
+    "instructions": ".gemini/AGENTS.md",
+    "skills": ".gemini/config/skills"
+  },
+  "claude-code": {
+    "instructions": ".claude/CLAUDE.md",
+    "skills": ".claude/skills"
+  }
+}
