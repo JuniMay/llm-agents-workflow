@@ -10,5 +10,13 @@
   "claude-code": {
     "instructions": ".claude/CLAUDE.md",
     "skills": ".claude/skills"
+  },
+  "deepseek-harness": {
+    "instructions": ".dsh/AGENTS.md",
+    "skills": ".agents/skills"
+  },
+  "opencode": {
+    "instructions": ".config/opencode/AGENTS.md",
+    "skills": ".agents/skills"
   }
 }
